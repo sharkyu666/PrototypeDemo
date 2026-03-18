@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>点位台账管理</title>
+<style>
+  body {
+    font-family: "Helvetica Neue", Helvetica, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    background-color: #f0f2f5;
+    padding: 20px;
+    margin: 0;
+  }
+  .page-container {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.1);
+    padding: 20px;
+    min-width: 900px;
+  }
+  .page-header {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #303133;
+    font-weight: 600;
+  }
+  /* 表格样式 */
+  table.el-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: #606266;
+  }
+  table.el-table th, table.el-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ebeef5;
+  }
+  table.el-table th {
+    background-color: #f5f7fa;
+    color: #909399;
+    font-weight: bold;
+  }
+  table.el-table tr:hover {
+    background-color: #f5f7fa;
+  }
+  /* 标签 Tag 样式 */
+  .el-tag {
+    display: inline-block;
+    padding: 0 8px;
+    line-height: 22px;
+    font-size: 12px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    white-space: nowrap;
+    margin-right: 8px;
+  }
+  .el-tag--success {
+    background-color: #f0f9eb;
+    border: 1px solid #e1f3d8;
+    color: #67c23a;
+  }
+  .el-tag--info {
+    background-color: #f4f4f5;
+    border: 1px solid #e9e9eb;
+    color: #909399;
+  }
+  .config-value {
+    color: #303133;
+    font-family: monospace;
+    font-size: 13px;
+  }
+  /* 操作按钮 */
+  .el-button--text {
+    color: #409EFF;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+  }
+  .el-button--text:hover {
+    color: #66b1ff;
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-container">
+  <div class="page-header">点位台账管理</div>
+  
+  <table class="el-table">
+    <thead>
+      <tr>
+        <th width="80">序号</th>
+        <th width="200">点位名称</th>
+   
+        <th width="250">巡查时间范围 (自定义)</th>
+        <th width="200">巡查频率 (自定义)</th>
+        <th width="100">操作</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>18栋大厅-大堂</td>
+        
+        <td>
+          <span class="el-tag el-tag--success">已开启</span>
+          <span class="config-value">09:00:00 - 18:00:00</span>
+        </td>
+        <td>
+          <span class="el-tag el-tag--success">已开启</span>
+          <span class="config-value">30分钟</span>
+        </td>
+        <td>
+          <button class="el-button--text">编辑</button>
+        </td>
+      </tr>
+      
+      <tr>
+        <td>2</td>
+        <td>18栋负一楼-电梯厅</td>
+      
+        <td>
+          <span class="el-tag el-tag--info">已关闭</span>
+          <span class="config-value" style="color:#909399; font-size:12px;">(执行全局默认)</span>
+        </td>
+        <td>
+          <span class="el-tag el-tag--info">已关闭</span>
+          <span class="config-value" style="color:#909399; font-size:12px;">(执行全局默认)</span>
+        </td>
+        <td>
+          <button class="el-button--text">编辑</button>
+        </td>
+      </tr>
+
+      <tr>
+        <td>3</td>
+        <td>小区正门-非机动车道</td>
+     
+        <td>
+          <span class="el-tag el-tag--success">已开启</span>
+          <span class="config-value">22:00:00 - 06:00:00</span>
+        </td>
+        <td>
+          <span class="el-tag el-tag--success">已开启</span>
+          <span class="config-value">2小时</span>
+        </td>
+        <td>
+          <button class="el-button--text">编辑</button>
+        </td>
+      </tr>
+      
+      <tr>
+        <td>4</td>
+        <td>地库入口-垃圾堆放点</td>
+    
+        <td>
+          <span class="el-tag el-tag--info">已关闭</span>
+        </td>
+        <td>
+          <span class="el-tag el-tag--success">已开启</span>
+          <span class="config-value">10分钟</span>
+        </td>
+        <td>
+          <button class="el-button--text">编辑</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
